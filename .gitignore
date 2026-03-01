@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+
+# Build / Distribution
+build/
+dist/
+*.spec
+
+# Generated content
+recordings/
+transcripts/
+mom/
+
+# OS
+.DS_Store
+Thumbs.db
